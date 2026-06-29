@@ -1,0 +1,119 @@
+[
+  {
+    "id": "correspondence",
+    "name": "Correspondence",
+    "description": "The Sphere of space and connection. Masters of Correspondence understand that all places are ultimately one place, and that distance is a matter of perspective.",
+    "sigil": "✦",
+    "ranks": [
+      "Immediate Spatial Perceptions — sense the area around you, detect what shares your space, touch across short distances",
+      "Pierce Space, Seal Gate — see through space, open and close small gates, sense connections between places",
+      "Rend Space, Co-locate Self — tear open gates, teleport yourself, be in two places at once briefly",
+      "Mutate Localities — reshape spatial relationships, create pocket spaces, alter distances",
+      "Co-location — exist fully in multiple locations simultaneously, master all spatial magic"
+    ]
+  },
+  {
+    "id": "entropy",
+    "name": "Entropy",
+    "description": "The Sphere of fate, fortune, and decay. Masters of Entropy understand the flows of probability and the inevitable dissolution of all patterns.",
+    "sigil": "∞",
+    "ranks": [
+      "Sense Fate & Fortune — perceive the currents of probability, detect lucky or cursed items and people",
+      "Control Probability — nudge chance, make unlikely outcomes more likely, curse or bless rolls of fate",
+      "Affect Predictable Patterns — accelerate or slow decay, destroy or preserve non-living matter, unravel simple systems",
+      "Affect Life — bring entropy to living things, heal by restoring order, age or de-age creatures",
+      "Affect Thought — unravel ideas, cause mental patterns to dissolve, create perfect order or total chaos in minds"
+    ]
+  },
+  {
+    "id": "forces",
+    "name": "Forces",
+    "description": "The Sphere of energy and elemental power. Masters of Forces command fire, electricity, gravity, light, and all the energies that move the physical world.",
+    "sigil": "⚡",
+    "ranks": [
+      "Perceive Forces — see all energies, detect electricity, heat, light, gravity, and radiation beyond normal senses",
+      "Control Minor Forces — redirect and shape small amounts of energy, light candles, deflect small projectiles",
+      "Transmute Minor Forces — transform one energy into another, change fire to light, redirect electricity",
+      "Control Major Forces — command massive energies, call lightning, create firestorms, fly by mastering gravity",
+      "Transmute Major Forces — become energy, transform into living fire or electricity, command forces on a cosmic scale"
+    ]
+  },
+  {
+    "id": "life",
+    "name": "Life",
+    "description": "The Sphere of living things. Masters of Life can heal, reshape, and transform any living creature — including themselves.",
+    "sigil": "☘",
+    "ranks": [
+      "Sense Life — perceive living auras, detect health and illness, sense the life force in all living things",
+      "Alter Simple Patterns, Heal Self — heal your own wounds, change simple life forms like plants and bacteria",
+      "Alter Self, Heal Life, Transform Simple Patterns — heal others, reshape your own body, transform simple creatures",
+      "Alter Complex Life Patterns, Transform Self — reshape any living thing, grant animal traits, undergo radical self-transformation",
+      "Transform / Create Complex Life Patterns, Perfect Metamorphosis — create new life forms, achieve perfect shapeshifting, rewrite the blueprint of life itself"
+    ]
+  },
+  {
+    "id": "matter",
+    "name": "Matter",
+    "description": "The Sphere of physical substance. Masters of Matter understand the nature of all non-living material and can reshape it at will.",
+    "sigil": "◆",
+    "ranks": [
+      "Matter Perceptions — sense the composition of materials, detect poisons, feel structural weaknesses, understand what things are made of",
+      "Basic Transmutation — change one simple material into another of similar form, alter the surface properties of objects",
+      "Alter Forms — reshape matter freely, change the form of objects, transmute complex compounds",
+      "Complex Transmutation — transform matter on an atomic level, create complex alloys, transmute matter into radically different substances",
+      "Alter Properties — rewrite the fundamental properties of matter, create substances with impossible qualities, transmute matter into energy"
+    ]
+  },
+  {
+    "id": "mind",
+    "name": "Mind",
+    "description": "The Sphere of consciousness and thought. Masters of Mind reach into the thoughts of others, project their consciousness, and shape the landscape of human awareness.",
+    "sigil": "◎",
+    "ranks": [
+      "Sense Thoughts & Emotions, Empower Self — read surface emotions, boost your own mental faculties, detect minds nearby",
+      "Read Surface Thoughts, Mental Impulse — read conscious thoughts, send simple mental messages, create illusions in one mind",
+      "Mental Link, Walk Among Dreams — forge telepathic bonds, enter and shape dreams, project complex mental images",
+      "Control Conscious Mind, Astral Projection — dominate waking minds, project your consciousness across vast distances, create shared mental spaces",
+      "Control Subconscious, Forge Psyche — rewrite memories and personalities, create new minds, achieve perfect mastery of all mental magic"
+    ]
+  },
+  {
+    "id": "prime",
+    "name": "Prime",
+    "description": "The Sphere of Quintessence — the raw magical energy that underlies all of reality. Masters of Prime touch the source of all magick itself.",
+    "sigil": "★",
+    "ranks": [
+      "Etheric Senses — perceive Quintessence, sense Nodes and Tass, detect magical workings and enchanted objects",
+      "Weave Odyllic Force, Fuel Pattern — channel Quintessence into magical workings, create Tass, enchant objects temporarily",
+      "Channel Quintessence — draw Quintessence directly from the Umbra, create magical vessels, dispel magick",
+      "Expel Base Energy — purify patterns, strip away enchantments, expel Paradox, create or destroy Quintessence freely",
+      "Alter Flow — control the flow of Quintessence on a cosmic scale, create or destroy Nodes, reshape the very fabric of magic"
+    ]
+  },
+  {
+    "id": "spirit",
+    "name": "Spirit",
+    "description": "The Sphere of the Umbra and its inhabitants. Masters of Spirit perceive and travel the spirit world, commanding its denizens and crossing between worlds.",
+    "sigil": "☽",
+    "ranks": [
+      "Spirit Sight, Spirit Sense — perceive spirits and the Gauntlet, sense the strength of the barrier between worlds",
+      "Touch Spirit, Manipulate Gauntlet — communicate with spirits, thin or thicken the Gauntlet, reach through the barrier",
+      "Pierce Gauntlet, Rouse & Lull Spirit — step sideways into the Umbra, awaken or quiet spirits, travel the spirit world",
+      "Rend Gauntlet, Seal Breach, Bind Spirit — tear open permanent gates, bind spirits into service, seal spiritual breaches",
+      "Forge Ephemera, Outward Journeys — create spirit matter, build spirit-constructs, travel the Deep Umbra, master all spirit magic"
+    ]
+  },
+  {
+    "id": "time",
+    "name": "Time",
+    "description": "The Sphere of temporal perception and manipulation. Masters of Time see into the past and future, and at the highest levels can travel through time itself.",
+    "sigil": "⧗",
+    "ranks": [
+      "Time Sense — feel the flow of time precisely, sense temporal distortions, know exactly what time it is anywhere",
+      "Past Sight, Future Sight — see into the past or glimpse probable futures, read the history of objects and places",
+      "Time Contraction, Time Dilation — speed up or slow down time in a local area, age or de-age objects",
+      "Time Determinism — change the probability of future events at the moment they branch, lock in specific outcomes",
+      "Future Travel, Time Immunity — travel physically through time, become immune to temporal effects, exist outside the flow of time"
+    ]
+  }
+]

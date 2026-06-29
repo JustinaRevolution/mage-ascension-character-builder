@@ -1,0 +1,16 @@
+[
+  { "id": "allies",    "name": "Allies",    "description": "Humans who actively help you — friends, contacts, colleagues who provide aid." },
+  { "id": "arcane",    "name": "Arcane",    "description": "You are hard to notice, remember, and track. Records about you fade; people forget your face." },
+  { "id": "avatar",    "name": "Avatar",    "description": "The strength of your inner magical essence. Determines your Quintessence pool." },
+  { "id": "chantry",   "name": "Chantry",   "description": "You have access to a chantry — a place of power shared with other mages." },
+  { "id": "destiny",   "name": "Destiny",   "description": "Fate smiles on you. You have a role to play in coming events, and the universe protects you until it's done." },
+  { "id": "dream",     "name": "Dream",     "description": "You receive visions and prophetic dreams that offer guidance." },
+  { "id": "familiar",  "name": "Familiar",  "description": "A spirit or enchanted animal that assists you and may share its power." },
+  { "id": "influence", "name": "Influence", "description": "Power over mortal institutions — media, government, finance, or criminal organizations." },
+  { "id": "library",   "name": "Library",   "description": "You have access to books, scrolls, and lore beyond what most mages can find." },
+  { "id": "mentor",    "name": "Mentor",    "description": "A more experienced mage who guides and occasionally assists you." },
+  { "id": "node",      "name": "Node",      "description": "You control or have access to a place of natural magical power that generates Quintessence." },
+  { "id": "resources", "name": "Resources", "description": "Wealth and material assets — money, property, and what it can buy." },
+  { "id": "sanctum",   "name": "Sanctum",   "description": "A warded personal space — laboratory, studio, or haven — that is magically your own." },
+  { "id": "talisman",  "name": "Talisman",  "description": "A powerful magical item permanently attuned to you." }
+]

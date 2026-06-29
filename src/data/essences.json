@@ -1,0 +1,22 @@
+[
+  {
+    "id": "dynamic",
+    "name": "Dynamic",
+    "description": "Changing, creative, wild. Your Avatar drives you toward new experiences and constant transformation. You are never still."
+  },
+  {
+    "id": "pattern",
+    "name": "Pattern",
+    "description": "Organizing, stable, building. Your Avatar seeks to create order and lasting structures from the chaos of the world."
+  },
+  {
+    "id": "primordial",
+    "name": "Primordial",
+    "description": "Ancient, instinctual, dream-based. Your Avatar connects you to deep primal forces that predate human civilization."
+  },
+  {
+    "id": "questing",
+    "name": "Questing",
+    "description": "Seeking, journeying, purposeful. Your Avatar drives you toward a specific goal or destiny that only you can fulfill."
+  }
+]

@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-mage-void:      #0D0820;
+  --color-mage-deep:      #1E0A40;
+  --color-mage-purple:    #5B2A9E;
+  --color-mage-bright:    #8B4AC8;
+  --color-mage-gold:      #C8A020;
+  --color-mage-gold-dark: #7A6010;
+  --color-mage-cream:     #EDE0C8;
+  --color-mage-stone:     #8C7A60;
+  --color-mage-border:    #3A1A60;
+
+  --font-cinzel: 'Cinzel', serif;
+  --font-crimson: 'Crimson Text', serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: #0D0820;
+  color: #EDE0C8;
+  font-family: 'Crimson Text', serif;
+  font-size: 16px;
+  min-height: 100vh;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+#root { width: 100%; }
+
+.font-cinzel { font-family: 'Cinzel', serif; }
+
+@media print {
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+  body {
+    background: white !important;
+    background-image: none !important;
+    color: black !important;
+  }
+}
+
+.print-only { display: none; }

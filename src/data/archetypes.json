@@ -1,0 +1,22 @@
+[
+  { "id": "architect",      "name": "Architect",      "description": "You build things that outlast you — systems, institutions, legacies." },
+  { "id": "avant-garde",    "name": "Avant-Garde",    "description": "You must be the first. Precedents are prisons." },
+  { "id": "bon-vivant",     "name": "Bon Vivant",     "description": "Life is too short not to enjoy. Seize every pleasure." },
+  { "id": "bravo",          "name": "Bravo",          "description": "Strength is its own argument. You use yours." },
+  { "id": "caregiver",      "name": "Caregiver",      "description": "Others suffer. You cannot stand it. You help." },
+  { "id": "conformist",     "name": "Conformist",     "description": "The group is stronger than the individual. You follow." },
+  { "id": "conniver",       "name": "Conniver",       "description": "Everyone has something you want. You know how to get it." },
+  { "id": "critic",         "name": "Critic",         "description": "Nothing is ever quite right. You make sure people know." },
+  { "id": "curmudgeon",     "name": "Curmudgeon",     "description": "Cynical? No. Realistic. The world is exactly as bad as you say." },
+  { "id": "deviant",        "name": "Deviant",        "description": "Rules exist to be broken. Society's limits are not yours." },
+  { "id": "director",       "name": "Director",       "description": "Chaos is the enemy. You bring order, whether asked or not." },
+  { "id": "fanatic",        "name": "Fanatic",        "description": "Your cause is everything. Doubt is betrayal." },
+  { "id": "jester",         "name": "Jester",         "description": "Laughter cuts deeper than any blade. You wield it well." },
+  { "id": "judge",          "name": "Judge",          "description": "Fairness matters above all. You weigh, and you decide." },
+  { "id": "loner",          "name": "Loner",          "description": "You never fit. You stopped trying. It's better this way." },
+  { "id": "martyr",         "name": "Martyr",         "description": "Any cause worth fighting for is worth dying for." },
+  { "id": "rebel",          "name": "Rebel",          "description": "Authority is a lie. You fight it wherever it breeds." },
+  { "id": "survivor",       "name": "Survivor",       "description": "Nothing stops you. Everything slows you down. You endure." },
+  { "id": "traditionalist", "name": "Traditionalist", "description": "The old ways hold wisdom the modern world has discarded." },
+  { "id": "visionary",      "name": "Visionary",      "description": "You see what others cannot. Your gift is showing them." }
+]

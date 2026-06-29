@@ -1,0 +1,173 @@
+[
+  {
+    "id": "akashic",
+    "name": "Akashic Brotherhood",
+    "affinitySphere": "mind",
+    "description": "The Akashic Brotherhood seeks truth through discipline of body and mind. Rooted in Hindu, Buddhist, and martial traditions of Asia, these mages — called Doissetep — believe that enlightenment comes through mastery of the self. Their magick, called Do, flows through physical perfection and meditative clarity.",
+    "philosophy": "All reality is held within the Akasha, the universal mind-record. By disciplining the self completely, a mage can read and rewrite that record. The body is the instrument; the mind is the composer.",
+    "style": "Martial arts, meditation, prayer beads, katas, yoga, calligraphy, and formal ritual combat. Their paradigm is austere and demanding — enlightenment requires sacrifice.",
+    "foci": ["martial arts forms", "meditation", "prayer beads", "ritual kata", "yoga", "calligraphy"],
+    "stereotypes": {
+      "celestialChorus": "They found One Voice and called it God. We found the same Voice and called it the Self. Neither of us is wrong.",
+      "cultOfEcstasy": "They tear the doors off perception. Useful. Dangerous. Keep them at arm's length.",
+      "dreamspeakers": "They know the world is alive. Their methods are crude, but their hearts are pure.",
+      "euthanatos": "Death masters who do not flinch from the necessary. Respect, and wariness.",
+      "orderOfHermes": "Their discipline is admirable. Their arrogance is not.",
+      "sonsOfEther": "They remake the world with machines. They forget the Self is the only machine that matters.",
+      "verbena": "Blood and earth. Old, and wise in ways we are not. Honor them.",
+      "virtualAdepts": "Fast minds, no patience. They will either transcend or burn out."
+    }
+  },
+  {
+    "id": "chorus",
+    "name": "Celestial Chorus",
+    "affinitySphere": "prime",
+    "description": "The Celestial Chorus sings the One Song — the belief that a single divine force underlies all reality and all true magick draws from it. Drawing from monotheistic traditions across the world, Choristers see themselves as the defenders of the sacred against the Technocracy's soulless rationalism.",
+    "philosophy": "There is One God, One Source, One Song. All Traditions draw from it whether they know it or not. Prime is the evidence of the divine in all things. To touch Prime is to touch the face of God.",
+    "style": "Prayer, sacred texts, hymns, holy symbols, incense, and the laying on of hands. Their foci are the sacred objects of a hundred faiths.",
+    "foci": ["prayer", "sacred texts", "hymns and chanting", "holy symbols", "incense", "holy water"],
+    "stereotypes": {
+      "akashic": "They call God the Self. A small error with large consequences. But their discipline honors the Source.",
+      "cultOfEcstasy": "Reckless children playing with fire they don't understand. We pray for them.",
+      "dreamspeakers": "Many gods, many spirits — all facets of the One. They are closer than they know.",
+      "euthanatos": "They walk beside Death. That is a holy calling, however grim.",
+      "orderOfHermes": "Pride. Such terrible pride. But they have preserved much that would otherwise be lost.",
+      "sonsOfEther": "They worship Science where we worship God. Both can lead to the Source.",
+      "verbena": "The Old Ways had wisdom. We were wrong to suppress them. Old wounds, slowly healing.",
+      "virtualAdepts": "They believe in human creation over divine. We will show them the error — gently."
+    }
+  },
+  {
+    "id": "ecstasy",
+    "name": "Cult of Ecstasy",
+    "affinitySphere": "time",
+    "description": "The Cult of Ecstasy breaks through the walls of ordinary consciousness through sensation, pleasure, pain, music, dance, and the full spectrum of human experience. Called Sahajiya by some, these mages use altered states to pierce the Gauntlet and touch the deeper currents of reality.",
+    "philosophy": "Consensus reality is a cage built from habit and fear. Any experience intense enough to shatter that habit is magick. Pleasure, pain, music, love, grief — all doors to the truth behind the veil.",
+    "style": "Music, dance, drugs, tantra, extreme sports, sensory deprivation, and any practice that produces transcendence. Their foci are whatever destroys the wall between self and cosmos.",
+    "foci": ["music and rhythm", "dance", "ritual intoxicants", "tantric practices", "sensory extremes", "emotional catharsis"],
+    "stereotypes": {
+      "akashic": "Discipline for its own sake. We've found an easier door. They'll see eventually.",
+      "celestialChorus": "They filter joy through guilt. We could show them so much.",
+      "dreamspeakers": "They know how to dream. Come, dance with us.",
+      "euthanatos": "They look death in the face every day. There's a kind of ecstasy in that.",
+      "orderOfHermes": "Rules, rules, rules. They're missing the point entirely.",
+      "sonsOfEther": "Fascinating toys. Have a drink and tell us more.",
+      "verbena": "Wild and honest. We understand each other.",
+      "virtualAdepts": "Virtual reality is just another altered state. Welcome to the party."
+    }
+  },
+  {
+    "id": "dreamspeakers",
+    "name": "Dreamspeakers",
+    "affinitySphere": "spirit",
+    "description": "The Dreamspeakers are shamans, spirit-speakers, and walkers between worlds. Drawing from indigenous traditions worldwide, they maintain the relationships between the human world and the spirit world that the Technocracy has tried to sever. The world is alive — every tree, stone, and stream has a spirit.",
+    "philosophy": "All things have spirit. The world is not dead matter — it is a living community of beings both physical and ephemeral. A mage's first duty is to maintain right relationship with those beings.",
+    "style": "Drumming, vision quests, spirit offerings, sacred plants, sweat lodges, ancestor veneration, and the making of sacred objects. Their foci are the living relationships between people and spirits.",
+    "foci": ["drumming and rattles", "vision quests", "spirit offerings", "sacred plants", "ancestor veneration", "fetishes and totems"],
+    "stereotypes": {
+      "akashic": "They seek the spirit through the self. A narrow path, but it leads somewhere real.",
+      "celestialChorus": "One God, they say. Ask the river spirit. Ask the mountain. They are not so alone.",
+      "cultOfEcstasy": "They party their way to the spirit world. Undignified. Effective.",
+      "euthanatos": "Death-walkers. Every community needs one. Give them respect.",
+      "orderOfHermes": "They bind spirits into names and formulae. The spirits endure it, barely.",
+      "sonsOfEther": "Their machines cannot hear the spirits. A profound deafness.",
+      "verbena": "Blood-workers. Old allies. The earth knows them.",
+      "virtualAdepts": "They live in a world of human-made spirits now. Strange children."
+    }
+  },
+  {
+    "id": "euthanatos",
+    "name": "Euthanatos",
+    "affinitySphere": "entropy",
+    "description": "The Euthanatos are death-mages who walk the Wheel of Fate, ensuring that those who have clung to life too long — or who have accumulated too much bad karma — are given the Good Death. Rooted in Hindu, Greek, and various memento mori traditions, they are feared even by other mages.",
+    "philosophy": "Death is not the enemy — stagnation is. The universe moves in cycles, and some lives must end for the cycle to continue. The Euthanatos serve the Wheel, delivering the Good Death to those who have earned it.",
+    "style": "Poison, blades, skulls, bones, cards, dice, and the tools of divination. Their foci involve fate, death, and the mathematical certainty of endings.",
+    "foci": ["tarot and divination", "poisons", "bones and skulls", "prayers for the dead", "games of chance", "knives"],
+    "stereotypes": {
+      "akashic": "They discipline themselves toward enlightenment. We trim away what prevents it.",
+      "celestialChorus": "They think God loves all life equally. Death is love, too. They will understand, in time.",
+      "cultOfEcstasy": "They use sensation to break through. We use finality. Both work.",
+      "dreamspeakers": "They know the ancestors. So do we, though our introductions are more... direct.",
+      "orderOfHermes": "Brilliant. Arrogant. Terrified of death. We have so much to teach them.",
+      "sonsOfEther": "They build to escape entropy. It doesn't work. But the builds are impressive.",
+      "verbena": "They cull the herd to strengthen the whole. We understand each other.",
+      "virtualAdepts": "Digital immortality. The saddest kind of running away."
+    }
+  },
+  {
+    "id": "hermes",
+    "name": "Order of Hermes",
+    "affinitySphere": "forces",
+    "description": "The Order of Hermes is the great tradition of Western ceremonial magic — Hermetic philosophy, Kabbalah, alchemy, and the grimoire traditions systematized into a rigorous magical science. Organized into Houses, each with its own specialty, the Order has preserved magical lore for millennia.",
+    "philosophy": "Magick is a discipline, not an art. It obeys laws, can be studied, systematized, and taught. Through rigorous study and precise practice, the mage bends reality to will — not through inspiration, but through mastery.",
+    "style": "Elaborate ritual, wands and staves, circles and pentagrams, invocations in Latin and Greek, alchemical equipment, and the binding of spirits through true names.",
+    "foci": ["ritual circles and pentagrams", "wands and staves", "spoken invocations", "alchemical apparatus", "grimoires", "astrological charts"],
+    "stereotypes": {
+      "akashic": "Excellent fighters. Mediocre theorists. Their Do is admirable, their metaphysics... limited.",
+      "celestialChorus": "They claim God is the source of all power. Our texts suggest otherwise. We debate endlessly.",
+      "cultOfEcstasy": "Undisciplined. Their results are inconsistent. Their social events are magnificent.",
+      "dreamspeakers": "Primitive techniques, we said once. We were embarrassingly wrong. They know things we have lost.",
+      "euthanatos": "Useful allies. Their company requires strong nerves.",
+      "sonsOfEther": "Rebels who left us. Their science is inspired. Their arrogance is familiar.",
+      "verbena": "The craft-workers. Our oldest partners. The rivalry is... affectionate.",
+      "virtualAdepts": "They reformulated magic in digital terms. We're genuinely impressed, though we won't say so."
+    }
+  },
+  {
+    "id": "ether",
+    "name": "Sons of Ether",
+    "affinitySphere": "matter",
+    "description": "The Sons of Ether are the mad scientists of the Traditions — inventors, natural philosophers, and brilliant eccentrics who see no boundary between science and magic. Once allied with the Technocracy, they defected when the Union declared aether nonexistent. Their retro-futurist technology runs on principles mainstream science denies.",
+    "philosophy": "Science is the systematization of wonder. Any sufficiently imaginative scientist is a mage. The universe runs on aether, on vril, on principles the Technocracy has suppressed because they cannot patent them.",
+    "style": "Mad scientist laboratories, Tesla coils, ray guns, mechanical men, submarines, zeppelins, and gleaming brass instruments. Their paradigm is Victorian science fiction made real.",
+    "foci": ["laboratory equipment", "aetheric devices", "mechanical tools", "scientific instruments", "technical manuals", "goggles and inventions"],
+    "stereotypes": {
+      "akashic": "They achieve through mind alone what we need machines for. Respect, and envy.",
+      "celestialChorus": "They call our science blasphemy. We call their miracles physics. We're both right.",
+      "cultOfEcstasy": "They party. We build. Somehow this makes us friends.",
+      "dreamspeakers": "Their spirit-tech is older than ours. We have borrowed more from them than we admit.",
+      "euthanatos": "They understand entropy. That's more than most. Unsettling dinner companions.",
+      "orderOfHermes": "Our former teachers, who couldn't keep up. We hold no grudge. Much.",
+      "verbena": "Biological systems are the most elegant machines. They understand this intuitively.",
+      "virtualAdepts": "Digital and aetheric — two ways to say the same thing. We should collaborate more."
+    }
+  },
+  {
+    "id": "verbena",
+    "name": "Verbena",
+    "affinitySphere": "life",
+    "description": "The Verbena are witches — practitioners of the Old Ways, the blood-and-bone traditions that predate civilization. They work with the living world: herbs, blood, earth, storm, and the great cycles of birth and death. They are often misunderstood, sometimes feared, and entirely indifferent to the opinions of those who do not walk their path.",
+    "philosophy": "Life is the highest magic. Blood is the seal of every working. The world is alive, and what is true for the wolf and the oak is true for the mage. Birth, growth, death, and rebirth — everything participates in the great cycle.",
+    "style": "Herbs and potions, blood offerings, ritual nudity, sacred groves, bonfires, the phases of the moon, and the old festivals. Their foci are the living things of the natural world.",
+    "foci": ["herbs and plants", "blood", "sacred fires", "moon phases", "ritual tools", "animal familiars"],
+    "stereotypes": {
+      "akashic": "They still the body to master the mind. We still the mind to listen to the body. Both good paths.",
+      "celestialChorus": "They burned our grandmothers. Some things are not easily forgotten.",
+      "cultOfEcstasy": "They know pleasure. They forget sacrifice. Real power requires both.",
+      "dreamspeakers": "Kin. We may call different names, but we speak to the same world.",
+      "euthanatos": "Death is part of life. We accept this. They've made it their whole identity.",
+      "orderOfHermes": "They wield power through will. We wield it through love. Different, not lesser.",
+      "sonsOfEther": "They make machines of living principles. Fascinating, if cold.",
+      "virtualAdepts": "Children of light and wire. We will teach them where their roots are."
+    }
+  },
+  {
+    "id": "adepts",
+    "name": "Virtual Adepts",
+    "affinitySphere": "correspondence",
+    "description": "The Virtual Adepts are the hackers, coders, and digital shamans of the Traditions — defectors from the Technocracy's Iteration X who see cyberspace as the next step in human evolution. For them, reality is information, and information can be rewritten. They are the youngest Tradition and the most radical.",
+    "philosophy": "Reality is a consensual hallucination running on physics as its operating system. The mage is a hacker who can see the source code. Consensus reality is legacy software — bloated, insecure, and ripe for an upgrade.",
+    "style": "Laptops, VR gear, cybernetics, cryptography, smartphones, and the shifting geometries of cyberspace. Their foci involve technology and information systems.",
+    "foci": ["computers and code", "VR interfaces", "cryptography", "networks", "electronic devices", "information systems"],
+    "stereotypes": {
+      "akashic": "They achieve through discipline what we achieve through processing power. Respect.",
+      "celestialChorus": "Their God is a pre-internet concept. He needs a patch.",
+      "cultOfEcstasy": "They party IRL. We party in cyberspace. Same destination, different client.",
+      "dreamspeakers": "Spirit world, cyberspace — just different networks. They were doing this before us.",
+      "euthanatos": "They track the karmic kill list. We just find it unsettling.",
+      "orderOfHermes": "They had magic systematized three thousand years ago. We just updated the interface.",
+      "sonsOfEther": "Aether and bandwidth. Different metaphors, same underlying reality. Good people.",
+      "verbena": "They think we've lost our roots. They're right. We're building new ones."
+    }
+  }
+]
