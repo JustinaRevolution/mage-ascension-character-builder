@@ -2,7 +2,6 @@ import archetypes from '../../data/archetypes.json'
 import essences from '../../data/essences.json'
 import traditions from '../../data/traditions.json'
 import sphereData from '../../data/spheres.json'
-import CharacterSheet from '../sheet/CharacterSheet'
 
 const label = (id, list) => list.find(x => x.id === id)?.name || id || '—'
 const cap = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : '—'
@@ -23,6 +22,7 @@ export default function StepReview({ character, onUpdateNotes }) {
         <div className="bg-mage-deep rounded border border-mage-border p-4 space-y-2">
           <h3 className="font-cinzel text-mage-gold mb-3">Concept</h3>
           <p><span className="text-mage-stone">Name:</span> <span className="text-mage-cream">{meta.name || '—'}</span></p>
+          <p><span className="text-mage-stone">Concept:</span> <span className="text-mage-cream">{meta.concept || '—'}</span></p>
           <p><span className="text-mage-stone">Player:</span> <span className="text-mage-cream">{meta.player || '—'}</span></p>
           <p><span className="text-mage-stone">Chronicle:</span> <span className="text-mage-cream">{meta.chronicle || '—'}</span></p>
           <p><span className="text-mage-stone">Cabal:</span> <span className="text-mage-cream">{meta.cabal || '—'}</span></p>
@@ -92,10 +92,6 @@ export default function StepReview({ character, onUpdateNotes }) {
         >
           Print Character Sheet
         </button>
-      </div>
-
-      <div className="print-only">
-        <CharacterSheet character={character} />
       </div>
     </div>
   )

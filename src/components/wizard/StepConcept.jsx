@@ -29,6 +29,17 @@ export default function StepConcept({ meta, onChange }) {
         {textField('Cabal', 'cabal')}
       </div>
 
+      <div>
+        <label className="block text-xs font-cinzel text-mage-gold mb-1 uppercase tracking-widest">Concept</label>
+        <input
+          type="text"
+          value={meta.concept || ''}
+          onChange={e => onChange('concept', e.target.value)}
+          className="w-full bg-mage-deep border border-mage-border rounded px-3 py-2 text-mage-cream placeholder-mage-stone focus:border-mage-gold focus:outline-none"
+          placeholder="A brief description of who this mage is — e.g. 'Wandering scholar seeking forbidden truths'"
+        />
+      </div>
+
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div>
           <label className="block text-xs font-cinzel text-mage-gold mb-2 uppercase tracking-widest">Nature</label>

@@ -27,7 +27,7 @@ const ABILITY_GROUPS = [
 const cap = (label) => label === 'do' ? 'Do' : label.charAt(0).toUpperCase() + label.slice(1)
 
 export default function StepFreebies({
-  character,
+  character, freebiesRemaining,
   onUpdateAttribute, onUpdateAbility, onUpdateBackground,
   onUpdateArete, onUpdateWillpower, onUpdateSphere,
 }) {
@@ -36,15 +36,7 @@ export default function StepFreebies({
   const tradition = traditions.find(t => t.id === meta.tradition)
   const affinitySphere = tradition?.affinitySphere || null
 
-  const totalSpent =
-    Object.entries(freebiesSpent.attributes || {}).reduce((s, [, v]) => s + v * COSTS.attributes, 0) +
-    Object.entries(freebiesSpent.abilities  || {}).reduce((s, [, v]) => s + v * COSTS.abilities, 0) +
-    Object.entries(freebiesSpent.backgrounds|| {}).reduce((s, [, v]) => s + v * COSTS.backgrounds, 0) +
-    (freebiesSpent.arete     || 0) * COSTS.arete +
-    (freebiesSpent.willpower || 0) * COSTS.willpower +
-    Object.entries(freebiesSpent.spheres || {}).reduce((s, [, v]) => s + v * COSTS.spheres, 0)
-
-  const remaining = TOTAL_FREEBIES - totalSpent
+  const remaining = freebiesRemaining
 
   const Section = ({ title, children }) => (
     <div className="bg-mage-deep rounded border border-mage-border p-4 space-y-3">
@@ -72,7 +64,7 @@ export default function StepFreebies({
         <h2 className="text-2xl font-cinzel text-mage-gold mb-1">Freebie Points</h2>
         <p className="text-mage-stone text-sm">15 points to spend however you like. Spheres cost 7 pts/dot. Attributes 5, Abilities 2, Backgrounds 1, Arete 4, Willpower 1.</p>
         <div className={['mt-3 text-lg font-cinzel font-bold', remaining < 0 ? 'text-red-400' : 'text-mage-gold'].join(' ')}>
-          {remaining} / {TOTAL_FREEBIES} points remaining
+          {remaining} / 15 points remaining
         </div>
       </div>
 

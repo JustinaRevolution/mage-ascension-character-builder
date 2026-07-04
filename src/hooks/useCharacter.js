@@ -5,6 +5,7 @@ const STORAGE_KEY = 'mage-ascension-draft'
 export const DEFAULT = {
   meta: {
     name: '', player: '', chronicle: '', cabal: '',
+    concept: '',
     nature: '', demeanor: '', essence: '', tradition: '',
   },
   attributes: {

@@ -3,15 +3,27 @@ import backgroundList from '../../data/backgrounds.json'
 
 const BACKGROUND_BUDGET = 7
 
-export default function StepAdvantages({ backgrounds, arete, willpower, onUpdateBackground, onUpdateArete, onUpdateWillpower }) {
+export default function StepAdvantages({
+  backgrounds, arete, willpower,
+  areteFreebies, willpowerFreebies, freebiesRemaining,
+  onUpdateBackground, onUpdateArete, onUpdateWillpower,
+}) {
   const spent = backgrounds.slots.reduce((s, slot) => s + slot.rating, 0)
   const remaining = BACKGROUND_BUDGET - spent
+
+  const Btn = ({ onClick, disabled, children }) => (
+    <button type="button" onClick={onClick} disabled={disabled}
+      className="w-7 h-7 rounded border border-mage-border text-mage-stone hover:text-mage-cream hover:border-mage-gold disabled:opacity-30 disabled:cursor-not-allowed text-sm transition-colors">
+      {children}
+    </button>
+  )
 
   return (
     <div className="space-y-8">
       <div>
         <h2 className="text-2xl font-cinzel text-mage-gold mb-1">Advantages</h2>
-        <p className="text-mage-stone text-sm">Distribute 7 Background points across up to 5 slots. Arete starts at 1; Willpower starts at 5. Both can be raised with Freebie Points in the next step.</p>
+        <p className="text-mage-stone text-sm">Distribute 7 Background points. You can also raise Arete and Willpower here using Freebie Points — raising Arete now raises your Sphere cap before you pick Spheres.</p>
+        <p className="text-xs text-mage-gold mt-2 font-cinzel">Freebie Points remaining: <span className={freebiesRemaining < 0 ? 'text-red-400' : ''}>{freebiesRemaining} / 15</span></p>
       </div>
 
       <div className="bg-mage-deep rounded border border-mage-border p-5 space-y-4">
@@ -64,20 +76,36 @@ export default function StepAdvantages({ backgrounds, arete, willpower, onUpdate
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="bg-mage-deep rounded border border-mage-border p-5">
           <h3 className="font-cinzel text-mage-gold mb-1">Arete</h3>
-          <p className="text-mage-stone text-xs mb-3">Measure of magical mastery. Starts at 1. Caps sphere ratings. Raise with Freebie Points (4 pts/dot). Recommended max 3 at creation.</p>
-          <div className="flex items-center gap-3">
-            <DotRating value={arete} max={10} onChange={onUpdateArete} />
-            <span className="text-mage-stone text-sm">{arete}</span>
+          <p className="text-mage-stone text-xs mb-3">Caps your Sphere ratings. Starts at 1. Each dot costs 4 Freebie Points. Recommended max 3 at creation.</p>
+          <div className="flex items-center gap-3 flex-wrap">
+            <DotRating value={arete} max={10} onChange={null} />
+            <div className="flex items-center gap-2 ml-auto">
+              <span className="text-xs text-mage-stone">4 pts/dot</span>
+              <Btn onClick={() => onUpdateArete(arete - 1)} disabled={areteFreebies <= 0}>−</Btn>
+              <span className="text-mage-cream text-sm w-4 text-center">{arete}</span>
+              <Btn onClick={() => onUpdateArete(arete + 1)} disabled={freebiesRemaining < 4 || arete >= 10}>+</Btn>
+            </div>
           </div>
+          {areteFreebies > 0 && (
+            <p className="text-xs text-mage-gold mt-2">{areteFreebies} dot{areteFreebies !== 1 ? 's' : ''} raised with freebies (−{areteFreebies * 4} pts)</p>
+          )}
         </div>
 
         <div className="bg-mage-deep rounded border border-mage-border p-5">
           <h3 className="font-cinzel text-mage-gold mb-1">Willpower</h3>
-          <p className="text-mage-stone text-xs mb-3">Inner resolve. Starts at 5. Raise with Freebie Points (1 pt/dot).</p>
-          <div className="flex items-center gap-3">
-            <DotRating value={willpower} max={10} onChange={onUpdateWillpower} />
-            <span className="text-mage-stone text-sm">{willpower}</span>
+          <p className="text-mage-stone text-xs mb-3">Inner resolve. Starts at 5. Each dot above 5 costs 1 Freebie Point.</p>
+          <div className="flex items-center gap-3 flex-wrap">
+            <DotRating value={willpower} max={10} onChange={null} />
+            <div className="flex items-center gap-2 ml-auto">
+              <span className="text-xs text-mage-stone">1 pt/dot</span>
+              <Btn onClick={() => onUpdateWillpower(willpower - 1)} disabled={willpowerFreebies <= 0}>−</Btn>
+              <span className="text-mage-cream text-sm w-4 text-center">{willpower}</span>
+              <Btn onClick={() => onUpdateWillpower(willpower + 1)} disabled={freebiesRemaining < 1 || willpower >= 10}>+</Btn>
+            </div>
           </div>
+          {willpowerFreebies > 0 && (
+            <p className="text-xs text-mage-gold mt-2">{willpowerFreebies} dot{willpowerFreebies !== 1 ? 's' : ''} raised with freebies (−{willpowerFreebies} pts)</p>
+          )}
         </div>
       </div>
     </div>

@@ -93,7 +93,7 @@ export default function CharacterSheet({ character }) {
       <div style={{ ...s.metaRow, marginBottom: '10px' }}>
         <MetaField label="Tradition" value={tradition?.name} />
         <MetaField label="Cabal" value={meta.cabal} />
-        <MetaField label="Concept" value="" />
+        <MetaField label="Concept" value={meta.concept} />
       </div>
 
       {/* Attributes */}

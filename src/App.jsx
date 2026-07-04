@@ -9,6 +9,7 @@ import StepAdvantages from './components/wizard/StepAdvantages'
 import StepSpheres    from './components/wizard/StepSpheres'
 import StepFreebies   from './components/wizard/StepFreebies'
 import StepReview     from './components/wizard/StepReview'
+import CharacterSheet  from './components/sheet/CharacterSheet'
 
 const STEPS = ['Concept','Tradition','Attributes','Abilities','Advantages','Spheres','Freebie Points','Review']
 
@@ -60,7 +61,10 @@ export default function App() {
         { key: 'mental',   attrs: ['perception','intelligence','wits'] },
       ]
       return groups.every(({ key, attrs }) => {
-        const spent = attrs.reduce((s, a) => s + (character.attributes[key][a] - 1), 0)
+        const spent = attrs.reduce((s, a) => {
+          const fb = character.freebiesSpent.attributes?.[a] || 0
+          return s + Math.max(0, character.attributes[key][a] - 1 - fb)
+        }, 0)
         return spent <= budgets[p[key]]
       })
     }
@@ -74,7 +78,10 @@ export default function App() {
         { key: 'knowledges', abilities: ['computer','cosmology','culture','enigmas','investigation','law','linguistics','lore','medicine','occult','science'] },
       ]
       return groups.every(({ key, abilities }) => {
-        const spent = abilities.reduce((s, a) => s + character.abilities[key][a], 0)
+        const spent = abilities.reduce((s, a) => {
+          const fb = character.freebiesSpent.abilities?.[a] || 0
+          return s + Math.max(0, character.abilities[key][a] - fb)
+        }, 0)
         return spent <= budgets[p[key]]
       })
     }
@@ -82,27 +89,52 @@ export default function App() {
   }
 
   const updateAttrAndTrackFreebie = (cat, attr, value) => {
-    const prev = character.attributes[cat][attr]
-    const delta = value - prev
+    const delta = value - character.attributes[cat][attr]
     if (delta !== 0) spendFreebie('attributes', attr, delta)
     updateAttribute(cat, attr, value)
   }
 
   const updateAbilityAndTrackFreebie = (group, ability, value) => {
-    const prev = character.abilities[group][ability]
-    const delta = value - prev
+    const delta = value - character.abilities[group][ability]
     if (delta !== 0) spendFreebie('abilities', ability, delta)
     updateAbility(group, ability, value)
   }
 
   const updateBackgroundAndTrackFreebie = (index, field, value) => {
     if (field === 'rating') {
-      const prev = character.backgrounds.slots[index].rating
-      const delta = value - prev
+      const delta = value - character.backgrounds.slots[index].rating
       if (delta !== 0) spendFreebie('backgrounds', index, delta)
     }
     updateBackground(index, field, value)
   }
+
+  const updateAreteAndTrackFreebie = (value) => {
+    const delta = value - character.arete
+    if (delta !== 0) spendFreebie('arete', null, delta)
+    updateArete(value)
+  }
+
+  const updateWillpowerAndTrackFreebie = (value) => {
+    const delta = value - character.willpower
+    if (delta !== 0) spendFreebie('willpower', null, delta)
+    updateWillpower(value)
+  }
+
+  const updateSphereAndTrackFreebie = (sphere, value) => {
+    const delta = value - character.spheres[sphere]
+    if (delta !== 0) spendFreebie('spheres', sphere, delta)
+    updateSphere(sphere, value)
+  }
+
+  const fs = character.freebiesSpent
+  const freebiesSpent =
+    Object.values(fs.attributes || {}).reduce((s, v) => s + v * 5, 0) +
+    Object.values(fs.abilities  || {}).reduce((s, v) => s + v * 2, 0) +
+    Object.values(fs.backgrounds|| {}).reduce((s, v) => s + v * 1, 0) +
+    (fs.arete     || 0) * 4 +
+    (fs.willpower || 0) * 1 +
+    Object.values(fs.spheres || {}).reduce((s, v) => s + v * 7, 0)
+  const freebiesRemaining = 15 - freebiesSpent
 
   const renderStep = () => {
     switch (step) {
@@ -110,17 +142,30 @@ export default function App() {
       case 1: return <StepTradition tradition={character.meta.tradition} onSelect={id => updateMeta('tradition', id)} />
       case 2: return <StepAttributes attributes={character.attributes} priority={character.attributePriority} onUpdate={updateAttribute} onSetPriority={setAttributePriority} />
       case 3: return <StepAbilities abilities={character.abilities} priority={character.abilityPriority} onUpdate={updateAbility} onSetPriority={setAbilityPriority} />
-      case 4: return <StepAdvantages backgrounds={character.backgrounds} arete={character.arete} willpower={character.willpower} onUpdateBackground={updateBackground} onUpdateArete={updateArete} onUpdateWillpower={updateWillpower} />
+      case 4: return (
+        <StepAdvantages
+          backgrounds={character.backgrounds}
+          arete={character.arete}
+          willpower={character.willpower}
+          areteFreebies={character.freebiesSpent.arete || 0}
+          willpowerFreebies={character.freebiesSpent.willpower || 0}
+          freebiesRemaining={freebiesRemaining}
+          onUpdateBackground={updateBackground}
+          onUpdateArete={updateAreteAndTrackFreebie}
+          onUpdateWillpower={updateWillpowerAndTrackFreebie}
+        />
+      )
       case 5: return <StepSpheres spheres={character.spheres} arete={character.arete} traditionId={character.meta.tradition} onUpdate={updateSphere} />
       case 6: return (
         <StepFreebies
           character={character}
+          freebiesRemaining={freebiesRemaining}
           onUpdateAttribute={updateAttrAndTrackFreebie}
           onUpdateAbility={updateAbilityAndTrackFreebie}
           onUpdateBackground={updateBackgroundAndTrackFreebie}
-          onUpdateArete={updateArete}
-          onUpdateWillpower={updateWillpower}
-          onUpdateSphere={updateSphere}
+          onUpdateArete={updateAreteAndTrackFreebie}
+          onUpdateWillpower={updateWillpowerAndTrackFreebie}
+          onUpdateSphere={updateSphereAndTrackFreebie}
         />
       )
       case 7: return <StepReview character={character} onUpdateNotes={updateNotes} />
@@ -129,6 +174,7 @@ export default function App() {
   }
 
   return (
+    <>
     <div className="no-print min-h-screen">
       <div className="max-w-5xl mx-auto px-4 py-6">
         <div className="flex items-center justify-between mb-4">
@@ -177,5 +223,10 @@ export default function App() {
         <div className="mt-4 text-xs text-mage-stone">Draft saved automatically.</div>
       </div>
     </div>
+
+    <div className="print-only">
+      <CharacterSheet character={character} />
+    </div>
+    </>
   )
 }
